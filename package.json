@@ -1,0 +1,22 @@
+{
+  "name": "notes-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small MCP server that lets Claude save and search notes on your computer",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test \"test/server.test.mjs\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
